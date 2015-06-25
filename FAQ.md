@@ -11,3 +11,14 @@
 
 **A:** Make sure you have installed USB COM port driver of LinkIt ONE. Prior the firmware update, make sure the MS <-> UART switch is in MS mode. If the switch is in UART mode, the firmware updater will report a timeout error.
 
+**Q: OS X cannot detect the USB COM port of LinkIt ONE**
+
+**A:** On OS X, make sure you have updated the firmware later than 1.1.08 of the LinkIt ONE, and make sure you have installed the [OS X COM port driver] prior to updating the firmware.
+
+**Q: My SIM card does not work**
+
+**A:** LinkIt ONE supports only GSM and GPRS(2.5G). 3G-only SIM cards are not supported. To connect to GPRS, make sure the APN and user name settings are correct.
+
+**Q: The board keeps resetting itself**
+
+**A:** Make sure the USB <-> BAT switch is in the USB position if there is no battery connected. If you switch to BAT (for Battery) mode, without attaching a battery, the board will keep resetting itself.
