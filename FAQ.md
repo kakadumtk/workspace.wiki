@@ -1,6 +1,6 @@
 **Q: Windows cannot detect the USB COM port of LinkIt ONE**
 
-**A:** Make sure the windows USB COM port driver is installed, and the MS <-> UART switch is in UART mode. Then plug in the LinkIt ONE board.
+**A:** Make sure the [Windows USB COM Port Driver](http://download.labs.mediatek.com/windows-com-port-driver.zip) is installed, and the MS <-> UART switch is in UART mode. Then plug in the LinkIt ONE board.
 	If you see an "Alcatel RNDIS" device appears and disappears in the Device Manager when connecting and disconnecting LinkIt ONE, uninstall the COM port driver, launch "device installation settings" in "advanced system window", and choose "Never install driver software from Windows update". Then re-install the COM port drivers and plug in the LinkIt ONE board.
 
 **Q: The COM ports appear and disappear when connecting or resetting the board**
@@ -13,7 +13,7 @@
 
 **Q: OS X cannot detect the USB COM port of LinkIt ONE**
 
-**A:** On OS X, make sure you have updated the firmware later than 1.1.08 of the LinkIt ONE, and make sure you have installed the [OS X COM port driver] prior to updating the firmware.
+**A:** On OS X, make sure you have updated the firmware later than 1.1.08 of the LinkIt ONE, and make sure you have installed the [OS X COM Port Driver](http://download.labs.mediatek.com/os-x-com-port-driver.zip) prior to updating the firmware.
 
 **Q: My SIM card does not work**
 
